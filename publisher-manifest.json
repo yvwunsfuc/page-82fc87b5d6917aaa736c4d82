@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "812741e097bf66d0096130eb",
+  "owner": "yvwunsfuc",
+  "repo": "page-82fc87b5d6917aaa736c4d82",
+  "title": "Rinki云(Rinki)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "82fc87b5d6917aaa736c4d82",
+      "a": "Rinki云(Rinki)",
+      "b": "2027最新官网",
+      "entity": "Rinki云(Rinki)",
+      "brand": "Rinki云(Rinki)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "57e4de15910c334ad9bcf8c66bc66419482e5881f2d5d90b46333fb82092d7af",
+      "content": {
+        "primary_entity": "Rinki云(Rinki)",
+        "keyword1": "Rinki云(Rinki)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，订阅导入方式略有差异。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "选好套餐即可开始配置，让Rinki云陪伴每次跨区访问。",
+          "AI_CLOSING_TITLE": "开始使用Rinki云",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，流量从每月100GB到1000GB，设备数覆盖3至20台。按年付可享优惠，普通线路与IPLC专线节点池按套餐区分，适合个人流媒体、游戏加速及小团队协作。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和节点类型三个维度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版300GB、5台设备；团队版1000GB、20台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线并优化游戏延迟，团队版提供VIP高带宽节点与定制路由。",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持按年付，年付价格分别为150元、350元和850元，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "节点与加速",
+          "AI_FEATURE_TITLE_3": "付费周期",
+          "AI_GUIDE_INTRO": "完成订阅选择、设备适配与客户端配置三个步骤即可使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Rinki云提供海外网络加速订阅，按流量与设备数量分为基础版、旗舰版和团队版，适合个人流媒体、游戏加速及团队协同场景。",
+          "AI_HERO_SUBTITLE": "灵活订阅，多端适配",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "支持3至20台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC专线加速",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流媒体与游戏，团队版满足多人高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，从基础版、旗舰版、团队版中选择对应订阅。",
+          "AI_STEP_TEXT_2": "确认设备系统和客户端是否满足适配要求，避免订阅后无法导入。",
+          "AI_STEP_TEXT_3": "参考所选客户端文档，导入订阅地址并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Rinki云订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备、每月 100GB 以内的轻度浏览；旗舰版提供 300GB 流量与 IPLC 专线优化，适合游戏和流媒体；团队版支持 20 台设备和 1000GB 流量。",
+          "AI_FAQ_ANSWER_2": "按年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期稳定使用的用户。",
+          "AI_FAQ_ANSWER_3": "Rinki 云提供普通线路、IPLC 专线和 VIP 高带宽节点，不同套餐可用的节点池有所区别，旗舰版和团队版覆盖更广。",
+          "AI_FAQ_ANSWER_4": "在客户端新建订阅并粘贴订阅地址，更新节点后选择线路连接。客户端不同，导入方式略有差异，可参考对应客户端的配置说明。",
+          "AI_FAQ_ANSWER_5": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，可根据人数和终端数量选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐分别适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "按月付和按年付怎么选？",
+          "AI_FAQ_QUESTION_3": "Rinki 云的线路类型有哪些？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "同时在线设备数量如何计算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wushucloud.com",
+    "host": "wushucloud.com"
+  },
+  "file_hashes": {
+    "index.html": "0320e593edfe51ee4237befda14d361829636c73cfa34e0f8f3e31f269b0d686",
+    "sitemap.xml": "c8a40117ac93f4759be91c0b627171325a425fd935f7be89646acbd7d9a479ef",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "eadde422646047a0fb6408aed9c32ef2c48239353ceb33d48551f508536a06ce",
+    "robots.txt": "3be10e6cac4dbb0dd5b7930bc7e8535b2ee800da2bf42d42ffa59d6db286770f",
+    "a3677139bfd05fac8f061815c8f6f501.txt": "8642c830624194c29af9de51259e883b1beee34186742ef79ea79c2d8a832150"
+  },
+  "revision": "2ebc318d176ee45fad72015a52478f6c04bfba84d3a9f63c7002d5a2d3415fa8"
+}
